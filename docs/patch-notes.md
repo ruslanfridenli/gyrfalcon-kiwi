@@ -93,3 +93,4 @@
 - patch 79 — gyrfalcon kiwi — neon breakout
 - patch 80 — gyrfalcon kiwi — neon breakout
 - patch 81 — gyrfalcon kiwi — neon breakout
+- patch 82 — gyrfalcon kiwi — neon breakout
