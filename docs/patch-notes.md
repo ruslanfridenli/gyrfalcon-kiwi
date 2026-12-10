@@ -218,3 +218,4 @@
 - patch 64 — gyrfalcon kiwi — neon breakout
 - patch 65 — gyrfalcon kiwi — neon breakout
 - patch 66 — gyrfalcon kiwi — neon breakout
+- patch 67 — gyrfalcon kiwi — neon breakout
